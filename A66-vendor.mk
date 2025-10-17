@@ -118,9 +118,6 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/etc/firmware/vidc.b03:system/etc/firmware/vidc.b03 \
     vendor/asus/A66/proprietary/etc/firmware/vidcfw.elf:system/etc/firmware/vidcfw.elf \
     vendor/asus/A66/proprietary/etc/firmware/a225_pfp.fw:system/etc/firmware/a225_pfp.fw \
-    vendor/asus/A66/proprietary/etc/firmware/wlan/prima/WCNSS_qcom_cfg.ini:system/etc/firmware/wlan/prima/WCNSS_qcom_cfg.ini \
-    vendor/asus/A66/proprietary/etc/firmware/wlan/prima/WCNSS_cfg.dat:system/etc/firmware/wlan/prima/WCNSS_cfg.dat \
-    vendor/asus/A66/proprietary/etc/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin:system/etc/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin \
     vendor/asus/A66/proprietary/etc/firmware/vidc.b01:system/etc/firmware/vidc.b01 \
     vendor/asus/A66/proprietary/etc/firmware/camera/A60K-RS-M6Mo.bin:system/etc/firmware/camera/A60K-RS-M6Mo.bin \
     vendor/asus/A66/proprietary/etc/firmware/vidc.b02:system/etc/firmware/vidc.b02 \
@@ -130,6 +127,11 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/etc/firmware/EC/A60K-DOCK-0213.rom:system/etc/firmware/EC/A60K-DOCK-0213.rom \
     vendor/asus/A66/proprietary/etc/firmware/a300_pfp.fw:system/etc/firmware/a300_pfp.fw \
     vendor/asus/A66/proprietary/etc/firmware/a225_pm4.fw:system/etc/firmware/a225_pm4.fw \
+    vendor/asus/A66/proprietary/etc/firmware/wcnss.mdt:system/etc/firmware/wcnss.mdt \
+    vendor/asus/A66/proprietary/etc/firmware/wcnss.b00:system/etc/firmware/wcnss.b00 \
+    vendor/asus/A66/proprietary/etc/firmware/wcnss.b01:system/etc/firmware/wcnss.b01 \
+    vendor/asus/A66/proprietary/etc/firmware/wcnss.b02:system/etc/firmware/wcnss.b02 \
+    vendor/asus/A66/proprietary/etc/firmware/wcnss.b04:system/etc/firmware/wcnss.b04 \
     vendor/asus/A66/proprietary/etc/firmware/modem_f2.mdt:system/etc/firmware/modem_fw.mdt \
     vendor/asus/A66/proprietary/etc/firmware/modem_f2.b00:system/etc/firmware/modem_fw.b00 \
     vendor/asus/A66/proprietary/etc/firmware/modem_f2.b01:system/etc/firmware/modem_fw.b01 \
@@ -309,11 +311,11 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/lib/libwapcore.so:system/lib/libwapcore.so \
     vendor/asus/A66/proprietary/lib/libthread_db.so:system/lib/libthread_db.so \
     vendor/asus/A66/proprietary/lib/libaudioparsers.so:system/lib/libaudioparsers.so \
-    vendor/asus/A66/proprietary/lib/mpu6050/libami_sensor_mw.so:system/lib/mpu6050/libami_sensor_mw.so \
-    vendor/asus/A66/proprietary/lib/mpu6050/libami.so:system/lib/mpu6050/libami.so \
-    vendor/asus/A66/proprietary/lib/mpu6050/libmllite.so:system/lib/mpu6050/libmllite.so \
-    vendor/asus/A66/proprietary/lib/mpu6050/libmlplatform.so:system/lib/mpu6050/libmlplatform.so \
-    vendor/asus/A66/proprietary/lib/mpu6050/libmplmpu.so:system/lib/mpu6050/libmplmpu.so \
+    vendor/asus/A66/proprietary/lib/mpu6050/libami_sensor_mw.so:system/lib/libami_sensor_mw6050.so \
+    vendor/asus/A66/proprietary/lib/mpu6050/libami.so:system/lib/libami6050.so \
+    vendor/asus/A66/proprietary/lib/mpu6050/libmllite.so:system/lib/libmllite6050.so \
+    vendor/asus/A66/proprietary/lib/mpu6050/libmlplatform.so:system/lib/libmlplatform6050.so \
+    vendor/asus/A66/proprietary/lib/mpu6050/libmplmpu.so:system/lib/libmplmpu6050.so \
     vendor/asus/A66/proprietary/lib/libdrmfs.so:system/lib/libdrmfs.so \
     vendor/asus/A66/proprietary/lib/libsystem_server.so:system/lib/libsystem_server.so \
     vendor/asus/A66/proprietary/lib/libctest.so:system/lib/libctest.so \
@@ -406,11 +408,11 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/lib/libmlplatform6050.so:system/lib/libmlplatform6050.so \
     vendor/asus/A66/proprietary/lib/libchromatix_imx074_default_video.so:system/lib/libchromatix_imx074_default_video.so \
     vendor/asus/A66/proprietary/lib/libbluedroid.so:system/lib/libbluedroid.so \
-    vendor/asus/A66/proprietary/lib/mpu3050/libami_sensor_mw.so:system/lib/mpu3050/libami_sensor_mw.so \
-    vendor/asus/A66/proprietary/lib/mpu3050/libami.so:system/lib/mpu3050/libami.so \
-    vendor/asus/A66/proprietary/lib/mpu3050/libmllite.so:system/lib/mpu3050/libmllite.so \
-    vendor/asus/A66/proprietary/lib/mpu3050/libmlplatform.so:system/lib/mpu3050/libmlplatform.so \
-    vendor/asus/A66/proprietary/lib/mpu3050/libmplmpu.so:system/lib/mpu3050/libmplmpu.so \
+    vendor/asus/A66/proprietary/lib/mpu3050/libami_sensor_mw.so:system/lib/libami_sensor_mw.so \
+    vendor/asus/A66/proprietary/lib/mpu3050/libami.so:system/lib/libami.so \
+    vendor/asus/A66/proprietary/lib/mpu3050/libmllite.so:system/lib/libmllite.so \
+    vendor/asus/A66/proprietary/lib/mpu3050/libmlplatform.so:system/lib/libmlplatform.so \
+    vendor/asus/A66/proprietary/lib/mpu3050/libmplmpu.so:system/lib/libmplmpu.so \
     vendor/asus/A66/proprietary/lib/libgeofence.so:system/vendor/lib/libgeofence.so \
     vendor/asus/A66/proprietary/lib/libmmwfdsrcinterface.so:system/lib/libmmwfdsrcinterface.so \
     vendor/asus/A66/proprietary/lib/libwfduibcsrcinterface.so:system/lib/libwfduibcsrcinterface.so \
@@ -485,11 +487,15 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/lib/libstlport.so:system/lib/libstlport.so \
     vendor/asus/A66/proprietary/lib/libqti-perfd-client.so:system/lib/libqti-perfd-client.so \
     vendor/asus/A66/proprietary/lib/libmmgesture_services.so:system/lib/libmmgesture_services.so \
-    vendor/asus/A66/proprietary/lib/libmmgestures-linux.so:system/lib/libmmgestures-linux.so
-
-#    vendor/asus/A66/proprietary/lib/hw/sensors6050.qcom.so:system/lib/hw/sensors6050.qcom.so \
-#    vendor/asus/A66/proprietary/lib/hw/audio_policy.msm8960.so:system/lib/hw/vendor-audio_policy.msm8960.so \
-#    vendor/asus/A66/proprietary/lib/hw/sensors.qcom.so:system/lib/hw/sensors.qcom.so \
+    vendor/asus/A66/proprietary/lib/libmmgestures-linux.so:system/lib/libmmgestures-linux.so \
+    vendor/asus/A66/proprietary/lib/hw/lights.msm8960.so:system/lib/hw/lights.msm8960.so \
+    vendor/asus/A66/proprietary/lib/hw/copybit.msm8960.so:system/lib/hw/copybit.msm8960.so \
+    vendor/asus/A66/proprietary/lib/hw/sensors6050.qcom.so:system/lib/hw/sensors6050.qcom.so \
+    vendor/asus/A66/proprietary/lib/hw/audio_policy.msm8960.so:system/lib/hw/audio_policy.msm8960.so \
+    vendor/asus/A66/proprietary/lib/hw/sensors.qcom.so:system/lib/hw/sensors.qcom.so \
+    vendor/asus/A66/proprietary/lib/hw/camera.msm8960.so:system/lib/hw/camera.msm8960.so \
+    vendor/asus/A66/proprietary/lib/hw/audio.primary.msm8960.so:system/lib/hw/audio.primary.msm8960.so \
+    vendor/asus/A66/proprietary/lib/hw/audio_policy.msm8960.so:system/lib/hw/audio_policy.msm8960.so 
 
 # vendor/asus/A66/proprietary/etc/thermald-8930.conf:system/etc/thermald-8930.conf \
 # vendor/asus/A66/proprietary/etc/thermald-perf.conf:system/etc/thermald-perf.conf \
