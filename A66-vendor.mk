@@ -159,10 +159,8 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/etc/init.asus.evtlog.sh:system/etc/init.asus.evtlog.sh \
     vendor/asus/A66/proprietary/etc/init.qcom.coex.sh:system/etc/init.qcom.coex.sh \
     vendor/asus/A66/proprietary/etc/init.asus.acl.sh:system/etc/init.asus.acl.sh \
-    vendor/asus/A66/proprietary/etc/audio_effects.conf:system/etc/audio_effects.conf \
     vendor/asus/A66/proprietary/etc/media_profiles.xml:system/etc/media_profiles.xml \
     vendor/asus/A66/proprietary/etc/bluetooth/blacklist.conf:system/etc/bluetooth/blacklist.conf \
-    vendor/asus/A66/proprietary/etc/bluetooth/audio.conf:system/etc/bluetooth/audio.conf \
     vendor/asus/A66/proprietary/etc/bluetooth/main.conf:system/etc/bluetooth/main.conf \
     vendor/asus/A66/proprietary/etc/bluetooth/iop_device_list.conf:system/etc/bluetooth/iop_device_list.conf \
     vendor/asus/A66/proprietary/etc/bluetooth/input.conf:system/etc/bluetooth/input.conf \
@@ -335,12 +333,6 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/lib/libmllite6050.so:system/lib/libmllite6050.so \
     vendor/asus/A66/proprietary/lib/libOmxEvrcDec.so:system/lib/libOmxEvrcDec.so \
     vendor/asus/A66/proprietary/lib/libwfdnative.so:system/lib/libwfdnative.so \
-    vendor/asus/A66/proprietary/lib/egl/libGLESv2S3D_adreno.so:system/lib/egl/libGLESv2S3D_adreno.so \
-    vendor/asus/A66/proprietary/lib/egl/libGLESv2_adreno.so:system/lib/egl/libGLESv2_adreno.so \
-    vendor/asus/A66/proprietary/lib/egl/libEGL_adreno.so:system/lib/egl/libEGL_adreno.so \
-    vendor/asus/A66/proprietary/lib/egl/libGLESv1_CM_adreno.so:system/lib/egl/libGLESv1_CM_adreno.so \
-    vendor/asus/A66/proprietary/lib/egl/eglsubAndroid.so:system/lib/egl/eglsubAndroid.so \
-    vendor/asus/A66/proprietary/lib/egl/libq3dtools_adreno.so:system/lib/egl/libq3dtools_adreno.so \
     vendor/asus/A66/proprietary/lib/libchromatix_ov2720_hfr.so:system/lib/libchromatix_ov2720_hfr.so \
     vendor/asus/A66/proprietary/lib/libwfdmmsink.so:system/lib/libwfdmmsink.so \
     vendor/asus/A66/proprietary/lib/libqdMetaData.so:system/lib/libqdMetaData.so \
@@ -394,7 +386,6 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/lib/libinvensense_hal6050.so:system/lib/libinvensense_hal6050.so \
     vendor/asus/A66/proprietary/lib/libtinyxml.so:system/lib/libtinyxml.so \
     vendor/asus/A66/proprietary/lib/libqdp.so:system/lib/libqdp.so \
-    vendor/asus/A66/proprietary/lib/libalsautils.so:system/lib/libalsautils.so \
     vendor/asus/A66/proprietary/lib/libvideoeditor_osal.so:system/lib/libvideoeditor_osal.so \
     vendor/asus/A66/proprietary/lib/libquipc_ulp_adapter.so:system/vendor/lib/libquipc_ulp_adapter.so \
     vendor/asus/A66/proprietary/lib/libjSebring.so:system/lib/libjSebring.so \
@@ -466,24 +457,6 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/lib/libgenlock.so:system/lib/libgenlock.so \
     vendor/asus/A66/proprietary/lib/libtilerenderer.so:system/lib/libtilerenderer.so \
     vendor/asus/A66/proprietary/lib/libgesture-core.so:system/lib/libgesture-core.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/egl/eglsubAndroid.so:system/vendor/lib/egl/eglsubAndroid.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/egl/libEGL_adreno.so:system/vendor/lib/egl/libEGL_adreno.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/egl/libGLESv1_CM_adreno.so:system/vendor/lib/egl/libGLESv1_CM_adreno.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/egl/libGLESv2S3D_adreno.so:system/vendor/lib/egl/libGLESv2S3D_adreno.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/egl/libGLESv2_adreno.so:system/vendor/lib/egl/libGLESv2_adreno.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/egl/libq3dtools_adreno.so:system/vendor/lib/egl/libq3dtools_adreno.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libC2D2.so:system/vendor/lib/libC2D2.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libCB.so:system/vendor/lib/libCB.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libOpenCL.so:system/vendor/lib/libOpenCL.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libOpenVG.so:system/vendor/lib/libOpenVG.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libadreno_utils.so:system/vendor/lib/libadreno_utils.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libc2d2_a3xx.so:system/vendor/lib/libc2d2_a3xx.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libc2d2_z180.so:system/vendor/lib/libc2d2_z180.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libgsl.so:system/vendor/lib/libgsl.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libllvm-a3xx.so:system/vendor/lib/libllvm-a3xx.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libllvm-arm.so:system/vendor/lib/libllvm-arm.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libsc-a2xx.so:system/vendor/lib/libsc-a2xx.so \
-    vendor/asus/A66/proprietary/vendor/lib_new/libsc-a3xx.so:system/vendor/lib/libsc-a3xx.so \
     vendor/asus/A66/proprietary/lib/libstlport.so:system/lib/libstlport.so \
     vendor/asus/A66/proprietary/lib/libqti-perfd-client.so:system/lib/libqti-perfd-client.so \
     vendor/asus/A66/proprietary/lib/libmmgesture_services.so:system/lib/libmmgesture_services.so \
@@ -491,11 +464,27 @@ PRODUCT_COPY_FILES += \
     vendor/asus/A66/proprietary/lib/hw/lights.msm8960.so:system/lib/hw/lights.msm8960.so \
     vendor/asus/A66/proprietary/lib/hw/copybit.msm8960.so:system/lib/hw/copybit.msm8960.so \
     vendor/asus/A66/proprietary/lib/hw/sensors6050.qcom.so:system/lib/hw/sensors6050.qcom.so \
-    vendor/asus/A66/proprietary/lib/hw/audio_policy.msm8960.so:system/lib/hw/audio_policy.msm8960.so \
-    vendor/asus/A66/proprietary/lib/hw/sensors.qcom.so:system/lib/hw/sensors.qcom.so \
-    vendor/asus/A66/proprietary/lib/hw/camera.msm8960.so:system/lib/hw/camera.msm8960.so \
-    vendor/asus/A66/proprietary/lib/hw/audio.primary.msm8960.so:system/lib/hw/audio.primary.msm8960.so \
-    vendor/asus/A66/proprietary/lib/hw/audio_policy.msm8960.so:system/lib/hw/audio_policy.msm8960.so 
+    vendor/asus/A66/proprietary/lib/hw/sensors.qcom.so:$(TARGET_COPY_OUT_VENDOR)/lib/sensors.a66.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/egl/eglsubAndroid.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/eglsubAndroid.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/egl/libEGL_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libEGL_adreno.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/egl/libGLESv1_CM_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLESv1_CM_adreno.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/egl/libGLESv2S3D_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLESv2S3D_adreno.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/egl/libGLESv2_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLESv2_adreno.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/egl/libq3dtools_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libq3dtools_adreno.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libC2D2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libC2D2.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libCB.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCB.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCL.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libOpenVG.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenVG.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libadreno_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libadreno_utils.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libc2d2_a3xx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc2d2_a3xx.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libc2d2_z180.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc2d2_z180.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libgsl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgsl.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libllvm-a3xx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libllvm-a3xx.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libllvm-arm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libllvm-arm.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libsc-a2xx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsc-a2xx.so \
+    vendor/asus/A66/proprietary/vendor/lib_newer/libsc-a3xx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsc-a3xx.so \
+    vendor/asus/A66/proprietary/lib/hw/camera.msm8960.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.vendor.so \
+    vendor/asus/A66/proprietary/lib/libtime_genoff.so:system/lib/libtime_genoff.so
 
 # vendor/asus/A66/proprietary/etc/thermald-8930.conf:system/etc/thermald-8930.conf \
 # vendor/asus/A66/proprietary/etc/thermald-perf.conf:system/etc/thermald-perf.conf \
@@ -652,12 +641,6 @@ PRODUCT_COPY_FILES += \
 #    vendor/asus/A66/proprietary/etc/wifi/hostapd.conf:system/etc/wifi/hostapd.conf \
 #    vendor/asus/A66/proprietary/etc/wifi/wpa_supplicant.conf:system/etc/wifi/wpa_supplicant.conf \
 #    vendor/asus/A66/proprietary/etc/audio_policy.conf:system/etc/audio_policy.conf \
-#    vendor/asus/A66/proprietary/lib/egl/eglsubAndroid.so:system/vendor/lib/egl/eglsubAndroid.so \
-#    vendor/asus/A66/proprietary/lib/egl/libEGL_adreno.so:system/vendor/lib/egl/libEGL_adreno.so \
-#    vendor/asus/A66/proprietary/lib/egl/libGLESv1_CM_adreno.so:system/vendor/lib/egl/libGLESv1_CM_adreno.so \
-#    vendor/asus/A66/proprietary/lib/egl/libGLESv2S3D_adreno.so:system/vendor/lib/egl/libGLESv2S3D_adreno.so \
-#    vendor/asus/A66/proprietary/lib/egl/libGLESv2_adreno.so:system/vendor/lib/egl/libGLESv2_adreno.so \
-#    vendor/asus/A66/proprietary/lib/egl/libq3dtools_adreno.so:system/vendor/lib/egl/libq3dtools_adreno.so \
 #    vendor/asus/A66/proprietary/bin/port-bridge:system/bin/port-bridge \
 #    vendor/asus/A66/proprietary/pittpatt/models/detection/yaw_roll_face_detectors.6/head-y0-yi45-p0-pi45-rp30-ri30.5-v24/full_model.bin:system/vendor/pittpatt/models/detection/yaw_roll_face_detectors.6/head-y0-yi45-p0-pi45-rp30-ri30.5-v24/full_model.bin \
 #    vendor/asus/A66/proprietary/pittpatt/models/detection/yaw_roll_face_detectors.6/head-y0-yi45-p0-pi45-r0-ri30.4a-v24/full_model.bin:system/vendor/pittpatt/models/detection/yaw_roll_face_detectors.6/head-y0-yi45-p0-pi45-r0-ri30.4a-v24/full_model.bin \
